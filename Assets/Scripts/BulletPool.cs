@@ -65,5 +65,11 @@ public class BulletPool : MonoBehaviour
         return _bulletPool[_bulletPool.Count - 1];
     }
 
+    public List<Bullet> GetAllBullets()
+    {
+        return _bulletPool;
+    }
+
+
 
 }

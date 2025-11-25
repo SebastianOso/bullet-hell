@@ -17,17 +17,17 @@ MonoBehaviour:
   EndWait: 0
   PatternSettings:
   - NumberOfBullets: 8
-    BulletSpeed: 5
+    BulletSpeed: 500
     CooldownAfterShot: 0.1
     PhaseOffset: 0
     AngleOffset: 0
   - NumberOfBullets: 8
-    BulletSpeed: 5
+    BulletSpeed: 500
     CooldownAfterShot: 0.1
     PhaseOffset: 0.5
     AngleOffset: 0
   - NumberOfBullets: 8
-    BulletSpeed: 5
+    BulletSpeed: 500
     CooldownAfterShot: 0.8
     PhaseOffset: 0
     AngleOffset: 0

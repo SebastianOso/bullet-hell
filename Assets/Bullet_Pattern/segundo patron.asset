@@ -17,57 +17,57 @@ MonoBehaviour:
   EndWait: 0
   PatternSettings:
   - NumberOfBullets: 1
-    BulletSpeed: 11
+    BulletSpeed: 1100
     CooldownAfterShot: 0.2
     PhaseOffset: 0
     AngleOffset: 0
   - NumberOfBullets: 1
-    BulletSpeed: 10
+    BulletSpeed: 1000
     CooldownAfterShot: 0.2
     PhaseOffset: 0.1
     AngleOffset: 0
   - NumberOfBullets: 1
-    BulletSpeed: 9
+    BulletSpeed: 900
     CooldownAfterShot: 0.2
     PhaseOffset: 0.2
     AngleOffset: 0
   - NumberOfBullets: 1
-    BulletSpeed: 8
+    BulletSpeed: 800
     CooldownAfterShot: 0.2
     PhaseOffset: 0.3
     AngleOffset: 0
   - NumberOfBullets: 1
-    BulletSpeed: 7
+    BulletSpeed: 700
     CooldownAfterShot: 0.2
     PhaseOffset: 0.4
     AngleOffset: 0
   - NumberOfBullets: 1
-    BulletSpeed: 6
+    BulletSpeed: 600
     CooldownAfterShot: 0.2
     PhaseOffset: 0.5
     AngleOffset: 0
   - NumberOfBullets: 1
-    BulletSpeed: 5
+    BulletSpeed: 500
     CooldownAfterShot: 0.2
     PhaseOffset: 0.6
     AngleOffset: 0
   - NumberOfBullets: 1
-    BulletSpeed: 4
+    BulletSpeed: 400
     CooldownAfterShot: 0.2
     PhaseOffset: 0.7
     AngleOffset: 0
   - NumberOfBullets: 1
-    BulletSpeed: 3
+    BulletSpeed: 300
     CooldownAfterShot: 0.2
     PhaseOffset: 0.8
     AngleOffset: 0
   - NumberOfBullets: 1
-    BulletSpeed: 2
+    BulletSpeed: 200
     CooldownAfterShot: 0.2
     PhaseOffset: 0.9
     AngleOffset: 0
   - NumberOfBullets: 1
-    BulletSpeed: 2
+    BulletSpeed: 200
     CooldownAfterShot: 0.2
     PhaseOffset: 1
     AngleOffset: 0
