@@ -1,29 +1,40 @@
 using UnityEngine;
 using System.Collections;
-using System.Collections.Generic; 
+using System.Collections.Generic;
 
+/// <summary>
+/// Executes sequences of radial shot patterns over time,
+/// automatically cycling between all assigned patterns.
+/// </summary>
 public class RadialShotWeapon : MonoBehaviour
 {
-    [SerializeField] private RadialShotPattern[] _patterns; // ← varios patrones
+    [SerializeField] private RadialShotPattern[] _patterns;
     private int _currentPatternIndex = 0;
 
     private bool _onShotPattern = false;
 
+    /// <summary>
+    /// Starts executing a pattern when none is currently active.
+    /// </summary>
     private void Update()
     {
-        if (_onShotPattern) 
+        if (_onShotPattern)
             return;
 
         StartCoroutine(RunPatternFor10Seconds());
     }
 
+    /// <summary>
+    /// Runs the current shot pattern for a fixed duration, applying
+    /// each RadialShotSetting in sequence.
+    /// Includes support for StartWait and EndWait.
+    /// </summary>
     private IEnumerator RunPatternFor10Seconds()
     {
         _onShotPattern = true;
 
         RadialShotPattern pattern = _patterns[_currentPatternIndex];
 
-        // Verificación para evitar IndexOutOfRange
         if (pattern.PatternSettings == null || pattern.PatternSettings.Length == 0)
         {
             Debug.LogError($"El patrón '{pattern.name}' no tiene PatternSettings asignados.");
@@ -54,9 +65,6 @@ public class RadialShotWeapon : MonoBehaviour
         yield return new WaitForSeconds(pattern.EndWait);
 
         _currentPatternIndex = (_currentPatternIndex + 1) % _patterns.Length;
-
         _onShotPattern = false;
     }
-
 }
-

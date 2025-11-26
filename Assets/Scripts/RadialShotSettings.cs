@@ -1,5 +1,8 @@
 using UnityEngine;
 
+/// <summary>
+/// Defines the configuration for a single radial shooting step within a pattern.
+/// </summary>
 [System.Serializable]
 public class RadialShotSettings
 {

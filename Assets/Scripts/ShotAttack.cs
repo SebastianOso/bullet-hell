@@ -1,16 +1,25 @@
 using UnityEngine;
 
+/// <summary>
+/// Provides static helper methods to spawn bullets in different shot patterns.
+/// </summary>
 public static class ShotAttack
 {
-    public static void SimpleShot (Vector2 origin, Vector2 velocity)
+    /// <summary>
+    /// Spawns a single bullet at a given origin with a specified velocity.
+    /// </summary>
+    public static void SimpleShot(Vector2 origin, Vector2 velocity)
     {
         Bullet bullet = BulletPool.Instance.RequestBullet();
         bullet.transform.position = origin;
         bullet.Velocity = velocity;
     }
 
-    public static void RadialShot 
-    (Vector2 origin, Vector2 aimDirection, RadialShotSettings settings)
+    /// <summary>
+    /// Shoots multiple bullets evenly spaced in a 360-degree radial pattern.
+    /// Supports angle and phase offsets.
+    /// </summary>
+    public static void RadialShot(Vector2 origin, Vector2 aimDirection, RadialShotSettings settings)
     {
         float angleBetweenBullets = 360f / settings.NumberOfBullets;
 
